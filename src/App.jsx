@@ -8,7 +8,7 @@ import Search from "./Components/Search";
 import apiRequest from "./Api/apiRequest";
 
 function App() {
-  const APIURL = "  http://localhost:3500/items";
+  const APIURL = "https://todo-app-0hfq.onrender.com/items";
 
   const [items, setItems] = useState([]);
   const [search, setSearch] = useState("");
