@@ -1,0 +1,19 @@
+{
+  "items": [
+    {
+      "id": "1",
+      "checked": false,
+      "desc": "Practice Coding"
+    },
+    {
+      "id": "2",
+      "checked": false,
+      "desc": "Learn React"
+    },
+    {
+      "id": "3",
+      "checked": true,
+      "desc": "Build Todo App"
+    }
+  ]
+}
